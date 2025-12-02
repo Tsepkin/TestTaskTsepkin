@@ -1,0 +1,248 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: StylizedWaterMobile
+  m_Shader: {fileID: 4800000, guid: 9cb4fbbbedb61184c917ae784e750212, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _DEBUGTRAILS_ON
+  - _RECEIVESHADOWS_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: _FoamOpacity
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 246430d6e4a2f37429fd2677b8541116, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FoamNoiseTexture:
+        m_Texture: {fileID: 2800000, guid: 246430d6e4a2f37429fd2677b8541116, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FoamTex:
+        m_Texture: {fileID: 2800000, guid: 743c4d2b8fe20124f9260175ab718f33, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NoiseTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: 247b6d6d7c5554d41908c887db9477ed, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap1:
+        m_Texture: {fileID: 2800000, guid: 247b6d6d7c5554d41908c887db9477ed, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RippleTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RippleTexture:
+        m_Texture: {fileID: 2800000, guid: 743c4d2b8fe20124f9260175ab718f33, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TrailTex:
+        m_Texture: {fileID: 10307, guid: 0000000000000000f000000000000000, type: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TrailTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WaterTexture:
+        m_Texture: {fileID: 2800000, guid: a24ddeee41b659a42b3e031e47a80ae2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Alpha: 0.8
+    - _AlphaCutoff: 0.1
+    - _ColorLerpScale: 4
+    - _Cull: 2
+    - _DebugRipples: 0
+    - _DebugTrails: 1
+    - _DepthTransparency: 0.1
+    - _DistortionScale: 1
+    - _DistortionStrength: 0.2
+    - _EmissionIntensity: 1
+    - _Exposure: 1
+    - _FoamEdgeIntensity: 1
+    - _FoamEdgeWidth: 2.55
+    - _FoamEmission: 1
+    - _FoamFalloff: 1.16
+    - _FoamIntensity: 2
+    - _FoamNoiseScale: -13.88
+    - _FoamNoiseSpeed: 0.05
+    - _FoamOpacity: 0
+    - _FoamScale: 1
+    - _FoamSegmentation: 1.5
+    - _FoamSpeed: 0.5
+    - _FoamThickness: 0.96
+    - _FoamThreshold: 0.45
+    - _FresnelExp: 0.41
+    - _FresnelPow: 3
+    - _FresnelStrength: 1
+    - _GlobalTime: 0
+    - _Glossiness: 0.5
+    - _Gradient1: 68.5
+    - _Gradient2: 1
+    - _HDRIntensity: 1
+    - _LargeTiling: 0.05
+    - _MainFoamIntensity: 2.12
+    - _MainFoamOpacity: 0.951
+    - _MainFoamScale: 27.42
+    - _MainFoamSpeed: 0.02
+    - _MaxRippleRadius: 0.3
+    - _MaxRippleSources: 10
+    - _MedTiling: 0.5
+    - _Metallic: 0
+    - _NormalScale: 1
+    - _NormalScrollSpeed: 0.05
+    - _NormalScrollSpeed1: 0.05
+    - _NormalScrollSpeed2: -0.03
+    - _NormalSpeed: 0.02
+    - _NormalStrength: 0.81
+    - _NormalTiling: 19.56
+    - _NormalTiling1: 15.13
+    - _NormalTiling2: 0.8
+    - _ObjectFoamFade: 5
+    - _ObjectFoamIntensity: 0.62
+    - _ObjectFoamSize: 1.5
+    - _ReceiveShadows: 1
+    - _ReflectionDistortion: 0.1
+    - _ReflectionStrength: 0.5
+    - _RefractionStrength: 0
+    - _RimLightIntensity: 3.21
+    - _RippleAmplitude: 0.05
+    - _RippleDecay: 5
+    - _RippleFalloff: 1.5
+    - _RippleFrequency: 5
+    - _RippleHeight: 0.5
+    - _RippleLifeTime: 2
+    - _RippleRadiusScale: 1
+    - _RippleSpeed: 2
+    - _RippleStrength: 0.3
+    - _RippleTexStrength: 1
+    - _Saturation: 1
+    - _SecondaryFoamIntensity: -1.3
+    - _SecondaryFoamOpacity: 0.304
+    - _SecondaryFoamScale: 7.49
+    - _SecondaryFoamSpeed: -0.01
+    - _ShadowFalloff: 2
+    - _ShadowIntensity: 1
+    - _ShadowStrength: 1
+    - _SmallTiling: 2
+    - _SpecularIntensity: 3.92
+    - _SpecularPower: 70
+    - _SpecularSmoothness: 0.25
+    - _SunReflectionDistortion: 0.65
+    - _SunReflectionIntensity: 0
+    - _SunReflectionSharpness: 1.94
+    - _SunReflectionSize: 0
+    - _SunReflectionStrength: 227.7
+    - _TrailAnimationSpeed: 0.27
+    - _TrailCenterIntensity: 0.69
+    - _TrailCount: 0
+    - _TrailDecay: 5
+    - _TrailDistortion: 0.341
+    - _TrailEdgeSharpness: 1.09
+    - _TrailEndWidth: 1
+    - _TrailFade: 2.25
+    - _TrailFadeLength: 0.5
+    - _TrailFadePower: 1.5
+    - _TrailFadeSpeed: 2.2
+    - _TrailFalloff: 5
+    - _TrailFrequency: 25
+    - _TrailIntensity: 0.73
+    - _TrailLength: 3.7
+    - _TrailLengthFade: 5
+    - _TrailLifeTime: 1.04
+    - _TrailMoveSpeed: 10.2
+    - _TrailNoiseScale: 1
+    - _TrailNoiseStrength: 0.3
+    - _TrailScale: 1
+    - _TrailScrollSpeed: 0.2
+    - _TrailSize: 1.85
+    - _TrailSpeed: 0.18
+    - _TrailStartWidth: 0.3
+    - _TrailStrength: 1.06
+    - _TrailTexScale: 1
+    - _TrailTexScrollSpeed: 0.5
+    - _TrailTextureScale: 0.1
+    - _TrailWidth: 2.18
+    - _Transparency: 0.539
+    - _WakeDecay: 1
+    - _WakeDistortion: 1
+    - _WakeFadeSpeed: 1
+    - _WakeFadeTime: 10
+    - _WakeFalloff: 2
+    - _WakeFrequency: 30
+    - _WakeIntensity: 3
+    - _WakeLength: 3
+    - _WakeLifeTime: 1.5
+    - _WakeNoiseScale: 2
+    - _WakeSpeed: 1
+    - _WakeVAngle: 30
+    - _WakeWidth: 5
+    - _WaveAmount: 0.1
+    - _WaveAmp: 0.12
+    - _WaveAmplitude: 0.05
+    - _WaveFreqLarge: 0.25
+    - _WaveFreqMed: 1.2
+    - _WaveFreqSmall: 6
+    - _WaveFrequency: 4.03
+    - _WaveSpeed: 1
+    - _ZWrite: 0
+    m_Colors:
+    - _BaseColor: {r: 0.02, g: 0.31999996, b: 0.54999995, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color0: {r: 0.22428346, g: 1, b: 0, a: 1}
+    - _Color1: {r: 0, g: 1, b: 0.36708856, a: 1}
+    - _Color2: {r: 0, g: 0.89433956, b: 0.852253, a: 1}
+    - _DebugColor: {r: 1, g: 0, b: 0, a: 1}
+    - _FoamColor: {r: 1, g: 1, b: 1, a: 1}
+    - _FoamOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _FresnelColor: {r: 0.109127805, g: 0.31039006, b: 0.4415095, a: 1}
+    - _HorizonColor: {r: 0.8399999, g: 1, b: 1, a: 0.15}
+    - _RippleColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
+    - _ShallowColor: {r: 0.19999996, g: 0.9, b: 0.85, a: 1}
+    - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SunDirection: {r: 0.5, g: 0.5, b: 0.5, a: 0}
+    - _SunReflectionColor: {r: 0, g: 0.036751222, b: 0.23018861, a: 1}
+    - _TrailColor: {r: 1, g: 1, b: 1, a: 1}
+    - _TrailObjects: {r: 0, g: 0, b: 0, a: 0}
+    - _TrailParams: {r: 41.14, g: 52.11, b: 26.15, a: 27.31}
+    - _TrailPoints: {r: 0, g: 0, b: 0, a: 0}
+    - _TrailTimes: {r: 0, g: 0, b: 0, a: 0}
+    - _WakeColor: {r: 1, g: 1, b: 1, a: 1}
+    - _WaterColor: {r: 0, g: 0.29999998, b: 0.6, a: 1}
+    - _WaterHDRColor: {r: 0.5943396, g: 0.60099024, b: 1, a: 1}
+    - _WaveDirection: {r: 1, g: 0, b: 0, a: 0}
+    - _WaveEmission: {r: 0.5, g: 0.7, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
